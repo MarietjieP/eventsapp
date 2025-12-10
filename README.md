@@ -1,0 +1,2 @@
+# eventsapp
+Coursework demo
